@@ -1,0 +1,574 @@
+{
+  "replicates": 2000,
+  "seed": 20261024,
+  "alpha": 0.05,
+  "configurations": [
+    {
+      "study": "power",
+      "k": 5000,
+      "design": "appendix_v2",
+      "pi": 0.05,
+      "mu": 3.5,
+      "quality": -1.0,
+      "rho": 0.0
+    },
+    {
+      "study": "power",
+      "k": 5000,
+      "design": "appendix_v2",
+      "pi": 0.05,
+      "mu": 3.5,
+      "quality": -1.0,
+      "rho": 0.5
+    },
+    {
+      "study": "power",
+      "k": 5000,
+      "design": "appendix_v2",
+      "pi": 0.05,
+      "mu": 3.5,
+      "quality": 0.0,
+      "rho": 0.0
+    },
+    {
+      "study": "power",
+      "k": 5000,
+      "design": "appendix_v2",
+      "pi": 0.05,
+      "mu": 3.5,
+      "quality": 0.0,
+      "rho": 0.5
+    },
+    {
+      "study": "power",
+      "k": 5000,
+      "design": "appendix_v2",
+      "pi": 0.05,
+      "mu": 3.5,
+      "quality": 1.0,
+      "rho": 0.0
+    },
+    {
+      "study": "power",
+      "k": 5000,
+      "design": "appendix_v2",
+      "pi": 0.05,
+      "mu": 3.5,
+      "quality": 1.0,
+      "rho": 0.5
+    },
+    {
+      "study": "power",
+      "k": 5000,
+      "design": "appendix_v2",
+      "pi": 0.2,
+      "mu": 3.5,
+      "quality": -1.0,
+      "rho": 0.0
+    },
+    {
+      "study": "power",
+      "k": 5000,
+      "design": "appendix_v2",
+      "pi": 0.2,
+      "mu": 3.5,
+      "quality": -1.0,
+      "rho": 0.5
+    },
+    {
+      "study": "power",
+      "k": 5000,
+      "design": "appendix_v2",
+      "pi": 0.2,
+      "mu": 3.5,
+      "quality": 0.0,
+      "rho": 0.0
+    },
+    {
+      "study": "power",
+      "k": 5000,
+      "design": "appendix_v2",
+      "pi": 0.2,
+      "mu": 3.5,
+      "quality": 0.0,
+      "rho": 0.5
+    },
+    {
+      "study": "power",
+      "k": 5000,
+      "design": "appendix_v2",
+      "pi": 0.2,
+      "mu": 3.5,
+      "quality": 1.0,
+      "rho": 0.0
+    },
+    {
+      "study": "power",
+      "k": 5000,
+      "design": "appendix_v2",
+      "pi": 0.2,
+      "mu": 3.5,
+      "quality": 1.0,
+      "rho": 0.5
+    },
+    {
+      "study": "power",
+      "k": 5000,
+      "design": "appendix_v2",
+      "pi": 0.0,
+      "mu": 3.5,
+      "quality": 0.0,
+      "rho": 0.0
+    },
+    {
+      "study": "power",
+      "k": 5000,
+      "design": "appendix_v2",
+      "pi": 0.0,
+      "mu": 3.5,
+      "quality": 0.0,
+      "rho": 0.5
+    },
+    {
+      "study": "tuning",
+      "k": 5000,
+      "design": "appendix_v2",
+      "pi": 0.05,
+      "mu": 3.5,
+      "quality": -1.0,
+      "rho": 0.5,
+      "pilot_design": "iid"
+    },
+    {
+      "study": "tuning",
+      "k": 5000,
+      "design": "appendix_v2",
+      "pi": 0.05,
+      "mu": 3.5,
+      "quality": 0.0,
+      "rho": 0.5,
+      "pilot_design": "iid"
+    },
+    {
+      "study": "tuning",
+      "k": 5000,
+      "design": "appendix_v2",
+      "pi": 0.05,
+      "mu": 3.5,
+      "quality": 1.0,
+      "rho": 0.5,
+      "pilot_design": "iid"
+    },
+    {
+      "study": "tuning",
+      "k": 5000,
+      "design": "appendix_v2",
+      "pi": 0.2,
+      "mu": 3.5,
+      "quality": -1.0,
+      "rho": 0.5,
+      "pilot_design": "iid"
+    },
+    {
+      "study": "tuning",
+      "k": 5000,
+      "design": "appendix_v2",
+      "pi": 0.2,
+      "mu": 3.5,
+      "quality": 0.0,
+      "rho": 0.5,
+      "pilot_design": "iid"
+    },
+    {
+      "study": "tuning",
+      "k": 5000,
+      "design": "appendix_v2",
+      "pi": 0.2,
+      "mu": 3.5,
+      "quality": 1.0,
+      "rho": 0.5,
+      "pilot_design": "iid"
+    },
+    {
+      "study": "density",
+      "k": 5000,
+      "design": "appendix_v2",
+      "pi": 0.2,
+      "alt_shape": 0.2,
+      "rho": 0.0,
+      "calibration_n": 250,
+      "contamination": 0.0
+    },
+    {
+      "study": "density",
+      "k": 5000,
+      "design": "appendix_v2",
+      "pi": 0.2,
+      "alt_shape": 0.2,
+      "rho": 0.0,
+      "calibration_n": 250,
+      "contamination": 0.1
+    },
+    {
+      "study": "density",
+      "k": 5000,
+      "design": "appendix_v2",
+      "pi": 0.2,
+      "alt_shape": 0.2,
+      "rho": 0.0,
+      "calibration_n": 250,
+      "contamination": 0.2
+    },
+    {
+      "study": "density",
+      "k": 5000,
+      "design": "appendix_v2",
+      "pi": 0.2,
+      "alt_shape": 0.2,
+      "rho": 0.0,
+      "calibration_n": 1000,
+      "contamination": 0.0
+    },
+    {
+      "study": "density",
+      "k": 5000,
+      "design": "appendix_v2",
+      "pi": 0.2,
+      "alt_shape": 0.2,
+      "rho": 0.0,
+      "calibration_n": 1000,
+      "contamination": 0.1
+    },
+    {
+      "study": "density",
+      "k": 5000,
+      "design": "appendix_v2",
+      "pi": 0.2,
+      "alt_shape": 0.2,
+      "rho": 0.0,
+      "calibration_n": 1000,
+      "contamination": 0.2
+    },
+    {
+      "study": "density",
+      "k": 5000,
+      "design": "appendix_v2",
+      "pi": 0.2,
+      "alt_shape": 0.2,
+      "rho": 0.5,
+      "calibration_n": 250,
+      "contamination": 0.0
+    },
+    {
+      "study": "density",
+      "k": 5000,
+      "design": "appendix_v2",
+      "pi": 0.2,
+      "alt_shape": 0.2,
+      "rho": 0.5,
+      "calibration_n": 250,
+      "contamination": 0.1
+    },
+    {
+      "study": "density",
+      "k": 5000,
+      "design": "appendix_v2",
+      "pi": 0.2,
+      "alt_shape": 0.2,
+      "rho": 0.5,
+      "calibration_n": 250,
+      "contamination": 0.2
+    },
+    {
+      "study": "density",
+      "k": 5000,
+      "design": "appendix_v2",
+      "pi": 0.2,
+      "alt_shape": 0.2,
+      "rho": 0.5,
+      "calibration_n": 1000,
+      "contamination": 0.0
+    },
+    {
+      "study": "density",
+      "k": 5000,
+      "design": "appendix_v2",
+      "pi": 0.2,
+      "alt_shape": 0.2,
+      "rho": 0.5,
+      "calibration_n": 1000,
+      "contamination": 0.1
+    },
+    {
+      "study": "density",
+      "k": 5000,
+      "design": "appendix_v2",
+      "pi": 0.2,
+      "alt_shape": 0.2,
+      "rho": 0.5,
+      "calibration_n": 1000,
+      "contamination": 0.2
+    },
+    {
+      "study": "density",
+      "k": 5000,
+      "design": "appendix_v2",
+      "pi": 0.0,
+      "alt_shape": 0.2,
+      "rho": 0.0,
+      "calibration_n": 250,
+      "contamination": 0.0
+    },
+    {
+      "study": "density",
+      "k": 5000,
+      "design": "appendix_v2",
+      "pi": 0.0,
+      "alt_shape": 0.2,
+      "rho": 0.0,
+      "calibration_n": 250,
+      "contamination": 0.2
+    },
+    {
+      "study": "density",
+      "k": 5000,
+      "design": "appendix_v2",
+      "pi": 0.0,
+      "alt_shape": 0.2,
+      "rho": 0.5,
+      "calibration_n": 250,
+      "contamination": 0.0
+    },
+    {
+      "study": "density",
+      "k": 5000,
+      "design": "appendix_v2",
+      "pi": 0.0,
+      "alt_shape": 0.2,
+      "rho": 0.5,
+      "calibration_n": 250,
+      "contamination": 0.2
+    },
+    {
+      "study": "joint",
+      "k": 5000,
+      "design": "appendix_v2",
+      "pi": 0.2,
+      "rho": 0.5,
+      "calibration_n": 250,
+      "contamination": 0.0,
+      "eval_null_shape": 0.5
+    },
+    {
+      "study": "joint",
+      "k": 5000,
+      "design": "appendix_v2",
+      "pi": 0.2,
+      "rho": 0.5,
+      "calibration_n": 250,
+      "contamination": 0.0,
+      "eval_null_shape": 0.2
+    },
+    {
+      "study": "joint",
+      "k": 5000,
+      "design": "appendix_v2",
+      "pi": 0.2,
+      "rho": 0.5,
+      "calibration_n": 250,
+      "contamination": 0.1,
+      "eval_null_shape": 0.5
+    },
+    {
+      "study": "joint",
+      "k": 5000,
+      "design": "appendix_v2",
+      "pi": 0.2,
+      "rho": 0.5,
+      "calibration_n": 250,
+      "contamination": 0.1,
+      "eval_null_shape": 0.2
+    },
+    {
+      "study": "joint",
+      "k": 5000,
+      "design": "appendix_v2",
+      "pi": 0.2,
+      "rho": 0.5,
+      "calibration_n": 250,
+      "contamination": 0.2,
+      "eval_null_shape": 0.5
+    },
+    {
+      "study": "joint",
+      "k": 5000,
+      "design": "appendix_v2",
+      "pi": 0.2,
+      "rho": 0.5,
+      "calibration_n": 250,
+      "contamination": 0.2,
+      "eval_null_shape": 0.2
+    },
+    {
+      "study": "joint",
+      "k": 5000,
+      "design": "appendix_v2",
+      "pi": 0.2,
+      "rho": 0.5,
+      "calibration_n": 1000,
+      "contamination": 0.0,
+      "eval_null_shape": 0.5
+    },
+    {
+      "study": "joint",
+      "k": 5000,
+      "design": "appendix_v2",
+      "pi": 0.2,
+      "rho": 0.5,
+      "calibration_n": 1000,
+      "contamination": 0.0,
+      "eval_null_shape": 0.2
+    },
+    {
+      "study": "joint",
+      "k": 5000,
+      "design": "appendix_v2",
+      "pi": 0.2,
+      "rho": 0.5,
+      "calibration_n": 1000,
+      "contamination": 0.1,
+      "eval_null_shape": 0.5
+    },
+    {
+      "study": "joint",
+      "k": 5000,
+      "design": "appendix_v2",
+      "pi": 0.2,
+      "rho": 0.5,
+      "calibration_n": 1000,
+      "contamination": 0.1,
+      "eval_null_shape": 0.2
+    },
+    {
+      "study": "joint",
+      "k": 5000,
+      "design": "appendix_v2",
+      "pi": 0.2,
+      "rho": 0.5,
+      "calibration_n": 1000,
+      "contamination": 0.2,
+      "eval_null_shape": 0.5
+    },
+    {
+      "study": "joint",
+      "k": 5000,
+      "design": "appendix_v2",
+      "pi": 0.2,
+      "rho": 0.5,
+      "calibration_n": 1000,
+      "contamination": 0.2,
+      "eval_null_shape": 0.2
+    },
+    {
+      "study": "joint",
+      "k": 5000,
+      "design": "appendix_v2",
+      "pi": 0.0,
+      "rho": 0.5,
+      "calibration_n": 1000,
+      "contamination": 0.0,
+      "eval_null_shape": 0.5
+    },
+    {
+      "study": "joint",
+      "k": 5000,
+      "design": "appendix_v2",
+      "pi": 0.0,
+      "rho": 0.5,
+      "calibration_n": 1000,
+      "contamination": 0.0,
+      "eval_null_shape": 0.2
+    },
+    {
+      "study": "joint",
+      "k": 5000,
+      "design": "appendix_v2",
+      "pi": 0.0,
+      "rho": 0.5,
+      "calibration_n": 1000,
+      "contamination": 0.2,
+      "eval_null_shape": 0.5
+    },
+    {
+      "study": "joint",
+      "k": 5000,
+      "design": "appendix_v2",
+      "pi": 0.0,
+      "rho": 0.5,
+      "calibration_n": 1000,
+      "contamination": 0.2,
+      "eval_null_shape": 0.2
+    },
+    {
+      "study": "proximal",
+      "k": 500,
+      "design": "appendix_v2",
+      "pi": 0.0,
+      "n": 1000,
+      "confounding": 0.0,
+      "effect": 0.2
+    },
+    {
+      "study": "proximal",
+      "k": 500,
+      "design": "appendix_v2",
+      "pi": 0.0,
+      "n": 1000,
+      "confounding": 0.75,
+      "effect": 0.2
+    },
+    {
+      "study": "proximal",
+      "k": 500,
+      "design": "appendix_v2",
+      "pi": 0.0,
+      "n": 1000,
+      "confounding": 1.5,
+      "effect": 0.2
+    },
+    {
+      "study": "proximal",
+      "k": 500,
+      "design": "appendix_v2",
+      "pi": 0.2,
+      "n": 1000,
+      "confounding": 0.0,
+      "effect": 0.2
+    },
+    {
+      "study": "proximal",
+      "k": 500,
+      "design": "appendix_v2",
+      "pi": 0.2,
+      "n": 1000,
+      "confounding": 0.75,
+      "effect": 0.2
+    },
+    {
+      "study": "proximal",
+      "k": 500,
+      "design": "appendix_v2",
+      "pi": 0.2,
+      "n": 1000,
+      "confounding": 1.5,
+      "effect": 0.2
+    }
+  ],
+  "python": "3.14.7 (main, Aug  5 2026, 10:29:49) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "pandas": "3.0.6",
+  "platform": "macOS-26.6.2-arm64-arm-64bit-Mach-O",
+  "workers": 3,
+  "source_sha256": "d2ee3166f7557794e46841e2d8da28da37f787d386ed32bd36a80fe80c6940d1"
+}

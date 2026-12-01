@@ -1,0 +1,15 @@
+{
+  "configurations": 58,
+  "families_per_configuration": 2000,
+  "total_families": 116000,
+  "numerical_checks_passed": 17,
+  "retained_study_configurations": 52,
+  "updated_tuning_configurations": 6,
+  "retained_study_source_sha256": "d2ee3166f7557794e46841e2d8da28da37f787d386ed32bd36a80fe80c6940d1",
+  "tuning_source_sha256": "806df31cfecc1ea27d5cbb059798f04f9ffae972bc874fc7f82faa95fc9369de",
+  "figure_source_sha256": "56f144df4dbd7be8f9dfd9a26c0c6088fd588a097b3098d48d8390e246fc199e",
+  "checks_source_sha256": "b6e631d8523159f4121e678fcb14c5b6cba52f9864630d197160d1bf7d03298b",
+  "tuning_checkpoint_source_hashes_verified": true,
+  "proximal_figure_source_sha256": "da8d415ac03cfe9463decfa966f4ee4a26da71686a253437abce5771a8581f2e",
+  "proximal_figure_metric": "Marginal null rejection at threshold 0.05; global null only"
+}

@@ -1,0 +1,27 @@
+{
+  "source_commit": "e9115f7e1ab578c315f2b85878a7670039a5d11b",
+  "date": "2026-11-30",
+  "source": "Research code for Active multiple testing with proxy p-values and e-values",
+  "included_tracked_files": 211,
+  "excluded": [
+    "Generated PDF figures",
+    "python/results/",
+    "python/figures/",
+    "R/figures/",
+    "R/log_concavity/plots/",
+    "Untracked internal notes and superseded exploratory scripts",
+    "Git history and local configuration"
+  ],
+  "changes": [
+    "Added root README, NOTICE, Make targets, and a here project marker",
+    "Updated R and Python setup documentation",
+    "Updated appendix README output examples",
+    "Removed a personal working directory and an obsolete commented path",
+    "Enabled failure handling in the Papalexi launcher"
+  ],
+  "scientific_source_hashes": {
+    "python/rebuttal_simulations/run.py": "806df31cfecc1ea27d5cbb059798f04f9ffae972bc874fc7f82faa95fc9369de",
+    "python/rebuttal_simulations/test_rules.py": "b6e631d8523159f4121e678fcb14c5b6cba52f9864630d197160d1bf7d03298b",
+    "python/rebuttal_simulations/appendix_figures.py": "da8d415ac03cfe9463decfa966f4ee4a26da71686a253437abce5771a8581f2e"
+  }
+}
