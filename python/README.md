@@ -1,9 +1,9 @@
 # Python code
 
-## Additional appendix experiments
+## Simulation suite
 
 Use the setup and Make targets in the top level README. The exact environment
-for those experiments is in `rebuttal_simulations/requirements.txt`; this is
+for those experiments is in `simulations/requirements.txt`; this is
 separate from the original Poetry environment below.
 
 ## Original experiments

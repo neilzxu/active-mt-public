@@ -1,4 +1,4 @@
-# Additional appendix simulations
+# Simulations
 
 This directory extends the manuscript's Gaussian and Beta simulation families.
 It adds family level FDR, power, and query cost comparisons, independent pilot
@@ -7,13 +7,13 @@ The executable design is in `run.py`; plotting is in `appendix_figures.py`.
 
 ## Reproduce
 
-From the repository root, install `python/rebuttal_simulations/requirements.txt`
+From the repository root, install `python/simulations/requirements.txt`
 in a Python environment, then run:
 
 ```sh
-OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python python/rebuttal_simulations/test_rules.py
-OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python python/rebuttal_simulations/run.py --replicates 2000 --workers 3
-python python/rebuttal_simulations/appendix_figures.py --output output/appendix
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python python/simulations/test_rules.py
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python python/simulations/run.py --replicates 2000 --workers 3
+python python/simulations/appendix_figures.py --output output/appendix
 ```
 
 The defaults use seed 20261024, 58 configurations, 2000 independent families per

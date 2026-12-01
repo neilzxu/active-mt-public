@@ -10,8 +10,9 @@ Checked on November 30, 2026 before publishing the initial snapshot.
 * All included Python source files passed syntax parsing.
 * All included R source files passed syntax parsing.
 * The Papalexi shell launcher passed shell syntax checking.
-* The appendix simulation runner, numerical checks, and figure exporter match
-  the source versions in the research snapshot exactly.
+* The simulation runner and numerical checks match the source versions in the
+  research snapshot exactly. The figure exporter differs only in its default
+  input and output paths; its numerical calculations are unchanged.
 
 These checks do not rerun the full 2000 replicate suite, the original R
 experiments, or the biological preprocessing pipeline. See the root README

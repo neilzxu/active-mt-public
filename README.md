@@ -1,7 +1,12 @@
 # Active multiple testing with proxy p-values and e-values
 
-Code accompanying the paper by Ziyu Xu, Catherine Wang, Larry Wasserman,
-Kathryn Roeder, and Aaditya Ramdas.
+Code accompanying [Active multiple testing with proxy p-values and e-values](https://arxiv.org/abs/2502.05715).
+
+By [Ziyu Xu](https://neilzxu.me/),
+[Catherine Wang](https://catherinewang1.github.io/),
+[Larry Wasserman](https://stat.cmu.edu/~larry/),
+[Kathryn Roeder](https://kathrynmroeder.github.io/), and
+[Aaditya Ramdas](https://web.stanford.edu/~aramdas/).
 
 This public repository is a cleaned snapshot of the research code, published
 with one initial commit. It includes the original R and Python experiments,
@@ -10,15 +15,15 @@ for the appendix figures. It does not include the private development history.
 
 ## Start here
 
-The additional appendix simulations have the most complete reproduction workflow.
+The simulation suite has the most complete reproduction workflow.
 Python 3.14 was used for the saved runs; exact package versions are recorded in
-`python/rebuttal_simulations/requirements.txt` and the published manifests.
+`python/simulations/requirements.txt` and the published manifests.
 From this repository's top folder:
 
 ```sh
 python3 -m venv .venv
 . .venv/bin/activate
-python -m pip install -r python/rebuttal_simulations/requirements.txt
+python -m pip install -r python/simulations/requirements.txt
 make test
 make appendix-figures
 ```
@@ -42,7 +47,7 @@ make simulations
 Full runs can take substantial time. Use a fresh results directory when changing
 simulation code. The runner records seeds, parameters, library versions, and source
 hashes, and rejects incompatible checkpoints. See
-[`python/rebuttal_simulations/README.md`](python/rebuttal_simulations/README.md)
+[`python/simulations/README.md`](python/simulations/README.md)
 for the model definitions, cost accounting, and interpretation of the results.
 The proximal example reports marginal null rejection at threshold 0.05.
 
@@ -50,8 +55,8 @@ The proximal example reports marginal null rejection at threshold 0.05.
 
 | Folder | Contents |
 | --- | --- |
-| `python/rebuttal_simulations/` | Additional appendix simulations, checks, and figure exporter |
-| `python/rebuttal_simulations/published/` | Saved summaries, paired comparisons, tuning diagnostics, and run manifests |
+| `python/simulations/` | Simulation suite, checks, and figure exporter |
+| `python/simulations/published/` | Saved summaries, paired comparisons, tuning diagnostics, and run manifests |
 | `python/active_mt/` | Original active testing and e-BH implementations |
 | `python/scripts/` | Original Gaussian experiments and plotting scripts |
 | `R/corr_sims/` | Original correlated p-value examples and simulations |
@@ -96,3 +101,20 @@ scope are recorded in `SOURCE_SNAPSHOT.json`.
 See [`NOTICE.md`](NOTICE.md) and `R/log_concavity/README.md` for attribution.
 No new license is assigned by this snapshot. Public availability does not
 change the rights or terms of code supplied by other authors.
+
+## Citation
+
+If you use this code, please cite the paper:
+
+```bibtex
+@misc{xu2025activemultipletesting,
+  title         = {Active multiple testing with proxy p-values and e-values},
+  author        = {Ziyu Xu and Catherine Wang and Larry Wasserman and Kathryn Roeder and Aaditya Ramdas},
+  year          = {2025},
+  eprint        = {2502.05715},
+  archivePrefix = {arXiv},
+  primaryClass  = {stat.ME},
+  doi           = {10.48550/arXiv.2502.05715},
+  url           = {https://arxiv.org/abs/2502.05715}
+}
+```

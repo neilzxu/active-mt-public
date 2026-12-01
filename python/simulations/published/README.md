@@ -16,7 +16,7 @@ Raw replicate files remain in the ignored results directory and can be recreated
 with the documented commands. To redraw the committed numerical summaries:
 
 ```sh
-python python/rebuttal_simulations/appendix_figures.py --results python/rebuttal_simulations/published --output output/appendix
+python python/simulations/appendix_figures.py --results python/simulations/published --output output/appendix
 ```
 
 The main README specifies distributions, cost accounting and the distinction
@@ -25,7 +25,7 @@ between marginal validity checks and empirical family level FDR comparisons.
 To rerun and replace only the updated tuning results, preserving the other studies:
 
 ```sh
-OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python python/rebuttal_simulations/run.py --studies tuning --replicates 2000 --workers 3 --output python/rebuttal_simulations/results/tuning_budget_curves
-python python/rebuttal_simulations/publish_tuning.py
-python python/rebuttal_simulations/appendix_figures.py --results python/rebuttal_simulations/published --figures tuning --output output/appendix
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python python/simulations/run.py --studies tuning --replicates 2000 --workers 3 --output python/simulations/results/tuning_budget_curves
+python python/simulations/publish_tuning.py
+python python/simulations/appendix_figures.py --results python/simulations/published --figures tuning --output output/appendix
 ```

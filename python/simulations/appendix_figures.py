@@ -215,8 +215,8 @@ def audit(s,out):
 
 def main():
     parser=argparse.ArgumentParser()
-    parser.add_argument('--results',type=Path,default=Path(__file__).parent/'results'/'appendix_v2')
-    parser.add_argument('--output',type=Path,default=Path(__file__).resolve().parents[3]/'active_mt'/'figures'/'additional_simulations')
+    parser.add_argument('--results',type=Path,default=Path(__file__).parent/'published')
+    parser.add_argument('--output',type=Path,default=Path(__file__).resolve().parents[2]/'output'/'appendix')
     parser.add_argument('--figures', nargs='+', choices=['power','by_ebh','tuning','density','joint','proximal'],
                         default=['power','by_ebh','tuning','density','joint','proximal'])
     args=parser.parse_args();style()

@@ -11,7 +11,7 @@ Rplots.pdf
 output/
 python/results/
 python/figures/
-python/rebuttal_simulations/results/
+python/simulations/results/
 R/figures/
 R/plots/
 R/log_concavity/plots/

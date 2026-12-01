@@ -17,11 +17,21 @@
     "Updated R and Python setup documentation",
     "Updated appendix README output examples",
     "Removed a personal working directory and an obsolete commented path",
-    "Enabled failure handling in the Papalexi launcher"
+    "Enabled failure handling in the Papalexi launcher",
+    "Renamed the public simulation folder to python/simulations",
+    "Changed figure exporter defaults to included summaries and output/appendix; numerical calculations unchanged"
   ],
   "scientific_source_hashes": {
+    "python/simulations/run.py": "806df31cfecc1ea27d5cbb059798f04f9ffae972bc874fc7f82faa95fc9369de",
+    "python/simulations/test_rules.py": "b6e631d8523159f4121e678fcb14c5b6cba52f9864630d197160d1bf7d03298b",
+    "python/simulations/appendix_figures.py": "93a215633d17e76ec825fd7ad585fc3f8411f6ccc0dec412a273504350f47f74"
+  },
+  "private_source_hashes": {
     "python/rebuttal_simulations/run.py": "806df31cfecc1ea27d5cbb059798f04f9ffae972bc874fc7f82faa95fc9369de",
     "python/rebuttal_simulations/test_rules.py": "b6e631d8523159f4121e678fcb14c5b6cba52f9864630d197160d1bf7d03298b",
     "python/rebuttal_simulations/appendix_figures.py": "da8d415ac03cfe9463decfa966f4ee4a26da71686a253437abce5771a8581f2e"
+  },
+  "source_path_mapping": {
+    "python/simulations/": "python/rebuttal_simulations/"
   }
 }
